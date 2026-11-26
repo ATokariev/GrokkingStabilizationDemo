@@ -1,0 +1,262 @@
+{
+  "by_run": [
+    {
+      "endpoints": 20,
+      "equal_pairs": 13,
+      "flip_coordinates": 3,
+      "points": 163,
+      "run": 1006,
+      "witness_pairs": 3
+    },
+    {
+      "endpoints": 11,
+      "equal_pairs": 7,
+      "flip_coordinates": 1,
+      "points": 163,
+      "run": 1007,
+      "witness_pairs": 1
+    },
+    {
+      "endpoints": 36,
+      "equal_pairs": 61,
+      "flip_coordinates": 23,
+      "points": 163,
+      "run": 1008,
+      "witness_pairs": 23
+    },
+    {
+      "endpoints": 8,
+      "equal_pairs": 4,
+      "flip_coordinates": 1,
+      "points": 163,
+      "run": 1009,
+      "witness_pairs": 1
+    },
+    {
+      "endpoints": 45,
+      "equal_pairs": 60,
+      "flip_coordinates": 29,
+      "points": 163,
+      "run": 1010,
+      "witness_pairs": 27
+    }
+  ],
+  "endpoint_dose_maps": 3960,
+  "level": "R1",
+  "pair_dose_rows": 4640,
+  "status": "PASS",
+  "threshold_grid_rows": 49,
+  "totals": {
+    "endpoints": 120,
+    "equal_pairs": 145,
+    "flip_coordinates": 57,
+    "points": 815,
+    "witness_pairs": 55
+  },
+  "witness": {
+    "J_by_dose": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "baseline_errors": [
+      0,
+      0
+    ],
+    "baseline_hamming": 0,
+    "counts": [
+      {
+        "J": 1,
+        "test": 4472,
+        "train": 4693
+      },
+      {
+        "J": 0,
+        "test": 4467,
+        "train": 4686
+      }
+    ],
+    "dose": 23,
+    "hamming_by_dose": [
+      0,
+      4,
+      5,
+      10,
+      11,
+      13,
+      15,
+      20,
+      26,
+      41,
+      44,
+      57,
+      60,
+      99,
+      112,
+      131,
+      162,
+      193,
+      221,
+      251,
+      280,
+      325,
+      349,
+      376,
+      425,
+      466,
+      502,
+      577,
+      602,
+      673,
+      736,
+      791,
+      837
+    ],
+    "hamming_test": 352,
+    "hamming_total": 376,
+    "hamming_train": 24,
+    "run": 1008,
+    "steps": [
+      26000,
+      28500
+    ],
+    "test_threshold_interval_inclusive": [
+      4468,
+      4472
+    ]
+  },
+  "witness_pair_map_difference_doses_min_max": [
+    28,
+    32
+  ],
+  "witness_pairs_in_runs_1008_and_1010": 50
+}

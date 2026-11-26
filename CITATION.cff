@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this dataset when using the evidence or verification programs. The code is licensed separately under MIT."
+type: dataset
+license: CC-BY-4.0
+title: "Modular addition: prediction equivalence under hidden-unit ablation (DEV-EXP7)"
+version: "1.0.0"
+authors:
+  - family-names: Tokariev
+    given-names: Artem
+    orcid: "https://orcid.org/0009-0003-5013-5173"
+date-released: "2026-11-26"
+repository-code: "https://github.com/ATokariev/GrokkingStabilizationDemo"
+url: "https://github.com/ATokariev/GrokkingStabilizationDemo/releases/tag/v1.0.0"

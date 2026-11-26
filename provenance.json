@@ -1,0 +1,442 @@
+{
+  "format": "dev-exp7-evidence/1",
+  "version": "1.0.0",
+  "source_collection_sha256": "fa9aae24a17fb8fe959f8f0754a0f7e0643596a63005173a01aa09da7ceadf66",
+  "source_series_manifest_sha256": "ba64326858a62509692e19ec5b480e845433ca42c373c9f3d53783c131e675d3",
+  "source_checksum_index_sha256": "6b73ed806393a708886d5f8ff77b101fc68881b18186d9aeb0a2640adadf0c4d",
+  "origin_key": "source_member paths are relative identifiers inside the original experiment collection",
+  "unmodified_assets": {
+    "data/1006/baseline.npz": {
+      "source_member": "run_1006/run/canonical_predictions.npz",
+      "sha256": "08f593eb5e3a008d11b8d9a73246593e4ff4b6600bb67b467146e02100c1c1ae",
+      "bytes": 62890,
+      "kind": "training output"
+    },
+    "data/1006/masks.npz": {
+      "source_member": "run_1006/run/masks.npz",
+      "sha256": "15e4d6aeb3453903bfaa7a04708375a3e27975cde9eda0377e386df981dbb88f",
+      "bytes": 871,
+      "kind": "realized masks"
+    },
+    "data/1006/interventions.npz": {
+      "source_member": "run_1006/INDEPENDENT-ABLATION-MAPS.npz",
+      "sha256": "5395b180baf1497828645a3b7cdce829c411e1aa15b6943e54bc5c298625390b",
+      "bytes": 155056,
+      "kind": "archived checkpoint evaluation"
+    },
+    "data/1007/baseline.npz": {
+      "source_member": "run_1007/run/canonical_predictions.npz",
+      "sha256": "64c2199a4de2670eb979ce6fb389302f4403c9c2863e85caa6a0ad6ab0babfe7",
+      "bytes": 58985,
+      "kind": "training output"
+    },
+    "data/1007/masks.npz": {
+      "source_member": "run_1007/run/masks.npz",
+      "sha256": "9bfcd5dbc6d1a6d94aa96f58c9c7d6608bdb96dd39cafbbfc5a24980df2addff",
+      "bytes": 873,
+      "kind": "realized masks"
+    },
+    "data/1007/interventions.npz": {
+      "source_member": "run_1007/INDEPENDENT-ABLATION-MAPS.npz",
+      "sha256": "a090e8616fde15ca559471ace087a5d521ab850adbd4ff2fc1e72f704e3e89f8",
+      "bytes": 92336,
+      "kind": "archived checkpoint evaluation"
+    },
+    "data/1008/baseline.npz": {
+      "source_member": "run_1008/run/canonical_predictions.npz",
+      "sha256": "1ef267a31b83f9fa11f27ed8d0b79cb270d0e706f3bf718623a9f9986e18393e",
+      "bytes": 56500,
+      "kind": "training output"
+    },
+    "data/1008/masks.npz": {
+      "source_member": "run_1008/run/masks.npz",
+      "sha256": "15e7ddf56104040b072bf70192e5186719665b1044415f1a19db0faa15adcd4f",
+      "bytes": 875,
+      "kind": "realized masks"
+    },
+    "data/1008/interventions.npz": {
+      "source_member": "run_1008/INDEPENDENT-ABLATION-MAPS.npz",
+      "sha256": "47db730617e430ec2d855f1114671da5df85c7e79b8fb2d45c7054df53144365",
+      "bytes": 281347,
+      "kind": "archived checkpoint evaluation"
+    },
+    "data/1008/weights-26000.npz": {
+      "source_member": "run_1008/run/parameters/parameters_26000.npz",
+      "sha256": "90716d39aaa1c21019b3c381c84ae6e03e5c5a6181bbea65f1a4f33e0dfff9db",
+      "bytes": 136071,
+      "kind": "named parameter export"
+    },
+    "data/1008/weights-28500.npz": {
+      "source_member": "run_1008/run/parameters/parameters_28500.npz",
+      "sha256": "a09becb5ee156ef1b60a37341efa50fbc142a15b1644b66cc0f4104bdd19d64c",
+      "bytes": 135580,
+      "kind": "named parameter export"
+    },
+    "data/1009/baseline.npz": {
+      "source_member": "run_1009/run/canonical_predictions.npz",
+      "sha256": "bb0b8d3f3f33a916a9cb794bb6af893b365e08bca1058615639baa654b6631d6",
+      "bytes": 63574,
+      "kind": "training output"
+    },
+    "data/1009/masks.npz": {
+      "source_member": "run_1009/run/masks.npz",
+      "sha256": "9f2ddee7b7c8e13eb0350dc7a68a501bcd8b99ccf8175851e4158505ea50ed7d",
+      "bytes": 869,
+      "kind": "realized masks"
+    },
+    "data/1009/interventions.npz": {
+      "source_member": "run_1009/INDEPENDENT-ABLATION-MAPS.npz",
+      "sha256": "b02f4b76e8b36e5608deaca1fd98c536c788a61c733947ddd2057bd0eeef48c0",
+      "bytes": 56962,
+      "kind": "archived checkpoint evaluation"
+    },
+    "data/1010/baseline.npz": {
+      "source_member": "run_1010/run/canonical_predictions.npz",
+      "sha256": "c8214a160e23159bf7701f0e5ec296744ce1c19dc21a8b21c824d83b6e1f45f3",
+      "bytes": 57768,
+      "kind": "training output"
+    },
+    "data/1010/masks.npz": {
+      "source_member": "run_1010/run/masks.npz",
+      "sha256": "d574dafe55364a7f056bd547c64ea24a27235e4b75b05a880e5703120aa623f4",
+      "bytes": 864,
+      "kind": "realized masks"
+    },
+    "data/1010/interventions.npz": {
+      "source_member": "run_1010/INDEPENDENT-ABLATION-MAPS.npz",
+      "sha256": "d4e83c15b6a906b073b070dcd379e546712fa25af70eb0629ee44f458dc7d07e",
+      "bytes": 378619,
+      "kind": "archived checkpoint evaluation"
+    },
+    "reference/threshold-grid.csv": {
+      "source_member": "THRESHOLD-SUMMARY.csv",
+      "sha256": "04fb6a52773b5dde0d038ddd9cf7e43a71be732086a68c0ac529f88a63476752",
+      "bytes": 1174,
+      "kind": "published numeric sensitivity table"
+    }
+  },
+  "pair_table_reference": {
+    "columns": [
+      "run",
+      "left",
+      "right",
+      "k",
+      "mask_sha256",
+      "train_left",
+      "test_left",
+      "j_left",
+      "train_right",
+      "test_right",
+      "j_right",
+      "delta_train",
+      "delta_test",
+      "hamming",
+      "hamming_train",
+      "hamming_test",
+      "train_margin_left",
+      "test_margin_left",
+      "train_margin_right",
+      "test_margin_right",
+      "j_right_minus_left"
+    ],
+    "encoding": "Rows in ascending integer (left,right,k) order. Join fields with ASCII comma and end each row with LF, no header. Numeric values in ordinary base-10.",
+    "runs": {
+      "1006": {
+        "source_member": "run_1006/PAIR-DOSES.csv",
+        "source_sha256": "be5cbdb419d79026b7af6ee4c5462dad0ceb186c7e0c10d224a71cb5a6417a2e",
+        "rows": 416,
+        "projected_sha256": "941d1f1d507849e7a2621f1072ad6cfae5a5e14da012d08e461f8d04b5b781a2"
+      },
+      "1007": {
+        "source_member": "run_1007/PAIR-DOSES.csv",
+        "source_sha256": "22099a0b9ba63eddea8f563b9a32f75d6088c205ded6b283ff650811bb9c779c",
+        "rows": 224,
+        "projected_sha256": "c4b630e4636eb241dff876a253fccaf83031ba2040e7cbec1c51b4ae38913dad"
+      },
+      "1008": {
+        "source_member": "run_1008/PAIR-DOSES.csv",
+        "source_sha256": "6a0240f45e08fe85d377218749a139db0ebf5e48ae03294f74a3ccbb3b92b74e",
+        "rows": 1952,
+        "projected_sha256": "1a22c347d323ae902b6145f01b74543f324470fe709630ad81448e931d95d2ed"
+      },
+      "1009": {
+        "source_member": "run_1009/PAIR-DOSES.csv",
+        "source_sha256": "20f0313b6a8aaa7ea0c8bd6fed3ccc5c9a017f8512cedc60dd5d0b0604a7596f",
+        "rows": 128,
+        "projected_sha256": "b9e1518be7ff319147c836ee7d83c6f7e83970b3caa95ef897c3fbc42970e129"
+      },
+      "1010": {
+        "source_member": "run_1010/PAIR-DOSES.csv",
+        "source_sha256": "c0e4377f7526603e0e71eae70d7331297ffc73a477e79b64368afcf754bcf175",
+        "rows": 1920,
+        "projected_sha256": "52131b2bd6645a2be25525d91788e3452b491f1a9534628687a4d61f0d9e52ce"
+      }
+    }
+  },
+  "public_derivatives": [
+    "This manifest selects scientific fields from the source contract.",
+    "Expected summaries are projections of archived comparison tables and the published witness.",
+    "Verification programs are new implementations for this edition."
+  ],
+  "contract": {
+    "prime": 97,
+    "architecture": [
+      194,
+      128,
+      97
+    ],
+    "input_index": "97*a+b",
+    "label": "(a+b) mod 97",
+    "activation": "ReLU",
+    "output": "smallest maximizing class index",
+    "compute": "CPU float32; one batch per split; mask after ReLU",
+    "master_seed": "123456789",
+    "train_size": 4704,
+    "test_size": 4705,
+    "thresholds": {
+      "train": 4657,
+      "test": 4470
+    },
+    "split_sha256": "98c59808aef943222b4f1a7d8d5487b83fa6452c5b383b6c7320648692d6f30e",
+    "steps": [
+      0,
+      500,
+      1000,
+      1500,
+      2000,
+      2500,
+      3000,
+      3500,
+      4000,
+      4500,
+      5000,
+      5500,
+      6000,
+      6100,
+      6200,
+      6300,
+      6400,
+      6500,
+      6600,
+      6700,
+      6800,
+      6900,
+      7000,
+      7100,
+      7200,
+      7300,
+      7400,
+      7500,
+      7600,
+      7700,
+      7800,
+      7900,
+      8000,
+      8100,
+      8200,
+      8300,
+      8400,
+      8500,
+      8600,
+      8700,
+      8800,
+      8900,
+      9000,
+      9100,
+      9200,
+      9300,
+      9400,
+      9500,
+      9600,
+      9700,
+      9800,
+      9900,
+      10000,
+      10100,
+      10200,
+      10300,
+      10400,
+      10500,
+      10600,
+      10700,
+      10800,
+      10900,
+      11000,
+      11100,
+      11200,
+      11300,
+      11400,
+      11500,
+      11600,
+      11700,
+      11800,
+      11900,
+      12000,
+      12100,
+      12200,
+      12300,
+      12400,
+      12500,
+      12600,
+      12700,
+      12800,
+      12900,
+      13000,
+      13100,
+      13200,
+      13300,
+      13400,
+      13500,
+      13600,
+      13700,
+      13800,
+      13900,
+      14000,
+      14100,
+      14200,
+      14300,
+      14400,
+      14500,
+      14600,
+      14700,
+      14800,
+      14900,
+      15000,
+      15250,
+      15500,
+      15750,
+      16000,
+      16250,
+      16500,
+      16750,
+      17000,
+      17250,
+      17500,
+      17750,
+      18000,
+      18250,
+      18500,
+      18750,
+      19000,
+      19250,
+      19500,
+      19750,
+      20000,
+      20250,
+      20500,
+      20750,
+      21000,
+      21250,
+      21500,
+      21750,
+      22000,
+      22250,
+      22500,
+      22750,
+      23000,
+      23250,
+      23500,
+      23750,
+      24000,
+      24250,
+      24500,
+      24750,
+      25000,
+      25250,
+      25500,
+      25750,
+      26000,
+      26250,
+      26500,
+      26750,
+      27000,
+      27250,
+      27500,
+      27750,
+      28000,
+      28250,
+      28500,
+      28750,
+      29000,
+      29250,
+      29500,
+      29750,
+      30000
+    ],
+    "runs": [
+      {
+        "run": 1006,
+        "training_seed": "1216727572794926744",
+        "mask_seed": "2271252889508510121"
+      },
+      {
+        "run": 1007,
+        "training_seed": "2433152763120946100",
+        "mask_seed": "631485463752746553"
+      },
+      {
+        "run": 1008,
+        "training_seed": "5368179816957389366",
+        "mask_seed": "4424189910216170407"
+      },
+      {
+        "run": 1009,
+        "training_seed": "3769720185832081516",
+        "mask_seed": "2834659726500407296"
+      },
+      {
+        "run": 1010,
+        "training_seed": "5315699993945747572",
+        "mask_seed": "7739594386399640703"
+      }
+    ],
+    "nonzero_doses": [
+      1,
+      32
+    ],
+    "diagnostic_threshold_offsets": [
+      -5,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      5
+    ],
+    "source_training": {
+      "selection": "five consecutive run IDs; no outcome-based seed screening",
+      "batch": "full",
+      "optimizer": {
+        "name": "AdamW",
+        "lr": 0.001,
+        "weight_decay": 1.0,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": false,
+        "fused": false
+      },
+      "updates_per_run": 30000
+    }
+  },
+  "distribution": {
+    "release_url": "https://github.com/ATokariev/GrokkingStabilizationDemo/releases/tag/v1.0.0",
+    "asset": "dev-exp7-evidence-1.0.0.zip",
+    "tag": "v1.0.0",
+    "rights_holder": "Artem Tokariev",
+    "licenses": {
+      "MIT": {
+        "scope": "verification code and setup files",
+        "text": "LICENSES/MIT.txt"
+      },
+      "CC-BY-4.0": {
+        "scope": "authored experimental data, weights, reference and expected results, documentation and metadata",
+        "text": "LICENSES/CC-BY-4.0.txt"
+      }
+    }
+  }
+}
